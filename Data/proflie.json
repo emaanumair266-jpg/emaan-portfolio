@@ -1,0 +1,113 @@
+{
+  "name": "Emaan Umair",
+  "title": "Student | Aspiring Web Developer",
+  "school": "Sadequain Academy",
+  "class": "10",
+
+  "introduction": "Hello! I am Emaan Umair, a Class 10 student at Sadequain Academy. I am passionate about technology, creativity, artificial intelligence and learning new skills.",
+
+  "about": "I am a motivated, creative and enthusiastic student who enjoys exploring technology and discovering new ideas. I am interested in computers, website development and artificial intelligence. I believe in continuous learning, improving my abilities and working towards my goals.",
+
+  "education": [
+    {
+      "school": "Sadequain Academy",
+      "qualification": "Currently studying in Class 10"
+    }
+  ],
+
+  "skills": [
+    "Communication",
+    "Creative Thinking",
+    "Problem Solving",
+    "Teamwork",
+    "Time Management",
+    "Digital Literacy",
+    "Basic Computer Skills",
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "JSON",
+    "Learning AI Tools"
+  ],
+
+  "interests": [
+    "Artificial Intelligence",
+    "Technology",
+    "Website Designing",
+    "Computer Science",
+    "Creative Projects",
+    "Learning New Skills",
+    "Software Development",
+    "Personal Development"
+  ],
+
+  "hobbies": [
+    "Exploring Technology",
+    "Learning New Things",
+    "Creative Thinking",
+    "Working on Digital Projects",
+    "Discovering New Ideas"
+  ],
+
+  "projects": [
+    {
+      "name": "Personal AI Digital Twin Website",
+      "description": "Developing a personal AI Digital Twin website to represent my digital identity, personality, education, skills, interests and future goals.",
+      "technologies": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "JSON"
+      ],
+      "status": "In Progress"
+    },
+    {
+      "name": "Personal Portfolio Website",
+      "description": "Creating a modern and responsive portfolio website to showcase my introduction, education, skills and personal projects.",
+      "technologies": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "status": "In Progress"
+    }
+  ],
+
+  "experience": [
+    {
+      "title": "Student and Technology Learner",
+      "description": "Developing knowledge of computers, web development and artificial intelligence through self-learning and educational activities."
+    },
+    {
+      "title": "Personal Portfolio Development",
+      "description": "Working on a personal AI Digital Twin website using HTML, CSS, JavaScript and JSON to present my education, skills, interests and career goals."
+    },
+    {
+      "title": "Problem Solving and Creative Learning",
+      "description": "Practising logical thinking, exploring new technologies, learning digital tools and developing creative solutions to different challenges."
+    },
+    {
+      "title": "AI Tools Exploration",
+      "description": "Exploring AI-powered coding assistants and learning how artificial intelligence can support creativity, programming and digital projects."
+    }
+  ],
+
+  "careerGoal": "My goal is to become a successful technology professional and develop expertise in artificial intelligence, web development and software engineering. I want to create innovative digital solutions, solve real-world problems and use technology to make a positive difference.",
+
+  "personalQualities": [
+    "Hardworking",
+    "Creative",
+    "Curious",
+    "Responsible",
+    "Self-Motivated",
+    "Adaptable",
+    "Quick Learner",
+    "Positive Attitude"
+  ],
+
+  "contact": {
+    "email": "emaanumair266@gmail.com",
+    "phone": "",
+    "github": "emaanumair266"
+  }
+}

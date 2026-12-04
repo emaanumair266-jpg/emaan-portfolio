@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090b1a">
+  <meta name="description" content="Emaan Umair — Student, aspiring web developer, and personal AI digital twin portfolio.">
+  <title>Emaan Umair | Digital Twin Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <div class="floating-particles" aria-hidden="true">
+    <span></span><span></span><span></span><span></span><span></span>
+  </div>
+
+  <header class="header" id="top">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Go to home">
+        <span class="brand-mark">EU</span>
+        <span class="brand-name">Emaan Umair</span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Open navigation menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#twin" class="nav-link">My Twin</a>
+        <a href="#contact" class="nav-link nav-cta">Contact</a>
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to light mode" title="Switch theme">
+          <span class="theme-icon sun" aria-hidden="true">☀</span>
+          <span class="theme-icon moon" aria-hidden="true">☾</span>
+          <span class="theme-thumb"></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-grid container">
+        <div class="hero-content reveal">
+          <div class="eyebrow"><span class="status-dot"></span> Available to learn &amp; create</div>
+          <h1>Hi, I'm <span class="gradient-text">Emaan Umair</span></h1>
+          <p class="hero-role"><span id="typedProfession" aria-live="polite"></span><span class="typing-caret" aria-hidden="true"></span></p>
+          <p class="hero-copy" id="heroIntroduction"></p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#about">Explore my profile <span aria-hidden="true">↗</span></a>
+            <a class="button button-secondary" href="#twin"><span class="button-icon">✦</span> Meet my digital twin</a>
+          </div>
+          <div class="hero-mini">
+            <div><strong id="projectCount">02</strong><span>Projects</span></div>
+            <div><strong id="skillCount">12</strong><span>Skills</span></div>
+            <div><strong id="interestCount">08</strong><span>Interests</span></div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="orbit orbit-one"><span></span></div>
+          <div class="orbit orbit-two"><span></span></div>
+          <div class="portrait-card">
+            <div class="portrait-glow"></div>
+            <div class="avatar" role="img" aria-label="Portrait placeholder for Emaan Umair">
+              <span>EU</span>
+              <div class="avatar-rings"></div>
+            </div>
+            <div class="floating-card floating-card-top">
+              <span class="float-icon purple">✦</span>
+              <div><small>Focus</small><strong>Learning AI</strong></div>
+            </div>
+            <div class="floating-card floating-card-bottom">
+              <span class="float-icon blue">&lt;/&gt;</span>
+              <div><small>Building</small><strong>Web Projects</strong></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#about" aria-label="Scroll to about section"><span></span></a>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div><span class="section-kicker">01 — About me</span><h2>Curious mind.<br><span class="gradient-text">Creative spirit.</span></h2></div>
+          <p>Getting to know the person behind the profile.</p>
+        </div>
+
+        <div class="about-grid">
+          <article class="about-card glass-card reveal">
+            <span class="card-number">01</span>
+            <h3>A little about me</h3>
+            <p id="aboutText"></p>
+          </article>
+
+          <article class="education-card glass-card reveal">
+            <div class="card-icon">🎓</div>
+            <div>
+              <span class="muted-label">Education</span>
+              <h3 id="schoolName"></h3>
+              <p id="className"></p>
+            </div>
+          </article>
+
+          <article class="qualities-card glass-card reveal">
+            <span class="card-number">02</span>
+            <h3>Personal qualities</h3>
+            <div class="tag-list" id="qualitiesList"></div>
+          </article>
+
+          <article class="goals-card glass-card reveal">
+            <div class="card-icon">🚀</div>
+            <div>
+              <span class="muted-label">My ambition</span>
+              <p id="careerGoal"></p>
+            </div>
+          </article>
+
+          <article class="hobbies-card glass-card reveal">
+            <span class="card-number">03</span>
+            <h3>What I enjoy</h3>
+            <div class="tag-list" id="hobbiesList"></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div><span class="section-kicker">02 — Skills</span><h2>What I'm <span class="gradient-text">growing</span></h2></div>
+          <p>A mix of technical, creative and personal strengths.</p>
+        </div>
+        <div class="skills-grid" id="skillsGrid"></div>
+
+        <div class="interests-strip reveal">
+          <div class="strip-title"><span>✦</span><h3>Areas of interest</h3></div>
+          <div class="interest-chips" id="interestChips"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div><span class="section-kicker">03 — Projects</span><h2>Ideas brought <span class="gradient-text">to life</span></h2></div>
+          <p>Selected work and ongoing learning projects.</p>
+        </div>
+        <div class="projects-grid" id="projectsGrid"></div>
+      </div>
+    </section>
+
+    <section class="section twin-section" id="twin">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div><span class="section-kicker">04 — AI Digital Twin</span><h2>Ask my <span class="gradient-text">digital twin</span></h2></div>
+          <p>Explore my story through a local, JavaScript-powered chat.</p>
+        </div>
+
+        <div class="twin-layout reveal">
+          <aside class="twin-profile">
+            <div class="twin-avatar">
+              <span>EU</span>
+              <i></i>
+            </div>
+            <h3>Emaan's Digital Twin</h3>
+            <p id="twinIntro">A local digital guide powered by my profile information.</p>
+            <div class="twin-status"><span></span> Twin online</div>
+            <div class="twin-note">ℹ This chat runs locally in your browser. No live AI service is connected.</div>
+          </aside>
+
+          <div class="chat-panel">
+            <div class="chat-header">
+              <div><span class="chat-avatar">EU</span><div><strong>Digital Twin</strong><small><i></i> Local assistant</small></div></div>
+              <button class="icon-button" id="clearChat" type="button" title="Clear chat" aria-label="Clear chat">↻</button>
+            </div>
+            <div class="chat-messages" id="chatMessages" aria-live="polite">
+              <div class="message ai-message">
+                <span class="message-avatar">EU</span>
+                <div class="message-bubble">Hello! I'm Emaan's digital twin. Ask me anything about her profile, interests, skills, projects or future goals.</div>
+              </div>
+            </div>
+            <div class="suggested-questions" id="suggestedQuestions"></div>
+            <form class="chat-form" id="chatForm">
+              <label class="sr-only" for="chatInput">Ask my digital twin</label>
+              <input id="chatInput" type="text" maxlength="240" placeholder="Ask me about Emaan..." autocomplete="off">
+              <button type="submit" aria-label="Send message">➤</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-layout">
+          <div class="contact-copy reveal">
+            <span class="section-kicker">05 — Get in touch</span>
+            <h2>Let's create<br><span class="gradient-text">something great</span></h2>
+            <p>Have a question or a project idea? Send a message using the form.</p>
+            <div class="contact-details">
+              <a id="githubLink" href="https://github.com/emaanumair266" target="_blank" rel="noopener noreferrer"><span>⌘</span><div><small>GitHub</small><strong id="githubName">@emaanumair266</strong></div></a>
+              <a id="emailDetail" href="mailto:emaanumair266@gmail.com"><span>✉</span><div><small>Email</small><strong>emaanumair266@gmail.com</strong></div></a>
+              <a class="email-button button button-secondary" href="mailto:emaanumair266@gmail.com">Email me <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+
+          <form class="contact-form glass-card reveal" id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="field">
+                <label for="name">Your name</label>
+                <input id="name" name="name" type="text" placeholder="Enter your name" autocomplete="name">
+                <small class="error-text"></small>
+              </div>
+              <div class="field">
+                <label for="email">Email address</label>
+                <input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email">
+                <small class="error-text"></small>
+              </div>
+            </div>
+            <div class="field">
+              <label for="subject">Subject</label>
+              <input id="subject" name="subject" type="text" placeholder="What would you like to discuss?">
+              <small class="error-text"></small>
+            </div>
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell me about your idea..."></textarea>
+              <small class="error-text"></small>
+            </div>
+            <button class="button button-primary submit-button" type="submit">Send message <span>➤</span></button>
+            <p class="form-note" id="formNote">Demo form — no message will be sent or stored.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a class="brand" href="#home"><span class="brand-mark">EU</span><span class="brand-name">Emaan Umair</span></a>
+      <p>© <span id="year"></span> Emaan Umair. All rights reserved.</p>
+      <div class="footer-links"><a href="#about">About</a><a href="#projects">Projects</a><a href="#twin">Digital Twin</a><a href="mailto:emaanumair266@gmail.com">Email</a><a href="https://github.com/emaanumair266" target="_blank" rel="noopener noreferrer">GitHub</a></div>
+      <a class="back-to-top" href="#top" aria-label="Back to top">↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
